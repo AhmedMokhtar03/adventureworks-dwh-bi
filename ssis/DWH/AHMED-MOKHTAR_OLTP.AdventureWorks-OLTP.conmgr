@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="AHMED-MOKHTAR_OLTP.AdventureWorks-OLTP"
+  DTS:DTSID="{D13889DF-79A4-4B47-92C6-42AC345AA464}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=AHMED-MOKHTAR\OLTP;Initial Catalog=AdventureWorks-OLTP;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-DWH-{D13889DF-79A4-4B47-92C6-42AC345AA464}AHMED-MOKHTAR\OLTP.AdventureWorks-OLTP;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
